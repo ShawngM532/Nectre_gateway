@@ -3,7 +3,7 @@ name = "nectre-gate"
 version = "0.1.0"
 description = "Register API endpoints once; let LLM agents find the right data source and get back results with provenance."
 readme = "README.md"
-license = "Apache-2.0"
+license = "GPL-3.0-or-later"
 requires-python = ">=3.11"
 dependencies = [
     "mcp>=2.3",
