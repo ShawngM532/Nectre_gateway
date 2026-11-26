@@ -1,6 +1,29 @@
-# Nectre-gate
+<p align="center">
+  <img src="assets/Group2.png" alt="Nectre" width="100%">
+</p>
 
-**Register API endpoints once. Let LLM agents find the right data source and get back results with provenance.**
+<h1 align="center">Nectre-gate</h1>
+
+<p align="center">
+  <strong>Register API endpoints once. Let LLM agents find the right data source and get back results with provenance.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/MCP-server-6E56CF" alt="MCP server">
+  <img src="https://img.shields.io/badge/licence-GPL--3.0--or--later-blue" alt="Licence: GPL-3.0-or-later">
+  <img src="https://img.shields.io/badge/status-MVP-orange" alt="Status: MVP">
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#registering-sources">Registering sources</a> ·
+  <a href="#safety">Safety</a> ·
+  <a href="#configuration">Configuration</a> ·
+  <a href="https://nectre.io">nectre.io</a>
+</p>
+
+---
 
 Nectre-gate is a small, self-hosted [Model Context Protocol](https://modelcontextprotocol.io) server. You register
 data APIs (from an OpenAPI spec or a short YAML manifest). Agents connect and see four fixed tools, however many
@@ -117,3 +140,10 @@ LLM `ask` tool, a labelled web fallback, signed records.
 ## Licence
 
 GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  Built by <a href="https://nectre.io"><strong>Nectre</strong></a><br>
+  For questions, partnerships or support, visit <a href="https://nectre.io">nectre.io</a>.
+</p>
